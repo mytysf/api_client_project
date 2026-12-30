@@ -1,0 +1,4 @@
+[OK] weather.csv oluşturuldu (48 satır).
+[404 SENARYO] 404 Bulunamadı: Adres hatalı (https://api.open-meteo.com/v1/yok-boyle-adres)
+[PARAMETRE SENARYO] Beklenmeyen durum kodu: 400
+[SAYAÇ] {'total_requests': 3, 'retries': 0, 'ok_200': 1, 'not_found_404': 1, 'rate_limit_429': 0, 'server_5xx': 0, 'network_errors': 0}
